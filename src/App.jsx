@@ -4,23 +4,42 @@ import CustomCursor from "./components/customCursor";
 import EducationCard from "./components/EducationCard";
 import Projects from "./components/Projects";
 import Experience from "./components/Experience";
-import Footer from "./components/Footer";
+import Contact from "./components/Contact";
 import Skills from "./components/Skills";
 
 
-function App(){
-  return(
+function App() {
+  return (
     <>
       <Header />
-      <Section />
+
+      <section id="home">
+        <Section />
+      </section>
+
       <CustomCursor />
-      <EducationCard />
-      <Skills />
-      <Projects />
-      <Experience />
-      <Footer />
+
+      <section id="education">
+        <EducationCard />
+      </section>
+
+      <section id="skills">
+        <Skills />
+      </section>
+
+      <section id="projects">
+        <Projects />
+      </section>
+
+      <section id="experience">
+        <Experience />
+      </section>
+
+      <section id="contact">
+        <Contact />
+      </section>
     </>
-  )
+  );
 }
 
 export default App;
